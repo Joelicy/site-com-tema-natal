@@ -1,0 +1,857 @@
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header{
+    background-color: #C0D1C9;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px 0;
+    z-index: 1000;
+}
+
+.header-produtos.rola{
+    background-color: #C0D1C9;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px 0;
+    z-index: 1000;
+}
+
+.header-produtos{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px 0;
+    z-index: 1000;
+}
+
+.logo{
+    width: 100px;
+    height: 80px;
+}
+
+.produto-nave{
+    max-width: 800px;
+    padding-left: 50px;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   transition: 1s;
+}
+
+.produto-nave.rolagem{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+}
+
+.tudo-nave{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+}
+
+.tudo-icones{ 
+    display: flex;
+    align-items: center;
+}
+
+.icones{
+    display: flex;
+    align-items: center;
+}
+
+header ul{
+    list-style-type: none;
+}
+
+header ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.header ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+.header ul li a:hover{
+    text-decoration: none;
+    color: #4D380B;
+}
+
+.header-produtos ul li a{
+    text-decoration: none;
+    color: white;
+    text-shadow: 0.1em 0.1em 0.2em rgb(17, 15, 15);
+}
+
+.header-produtos.rola ul li a{
+    text-decoration: none;
+    color: black;
+    text-shadow: none;
+}
+
+.header-produtos.rola ul li a:hover{
+    text-decoration: none;
+    color: #4D380B;
+    text-shadow: none;
+}
+
+.header-produtos ul li a:hover{
+    text-decoration: none;
+    color: #4D380B;
+    text-shadow: none;
+}
+
+.header i{
+    color:black;
+    margin-left: 10px;
+}
+
+.header i:hover{
+    color: #4D380B;
+    margin-left: 10px;
+}
+
+
+.header-produtos i{
+    color: white;
+    margin-left: 10px;
+    text-shadow: 0.1em 0.1em 0.2em rgb(17, 15, 15);
+}
+
+.header-produtos i:hover{
+    color: #4D380B;
+    margin-left: 10px;
+    text-shadow: 0.1em 0.1em 0.2em rgb(17, 15, 15);
+}
+
+.header-produtos.rola i{
+    color: black;
+    margin-left: 10px;
+    text-shadow: none;
+}
+
+.header-produtos.rola i:hover{
+    color: #4D380B;
+    margin-left: 10px;
+    text-shadow: none;
+}
+
+
+.banner{
+    background-image:url(imagem/Design\ sem\ nome\ \(14\).png) ;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+.img-login{
+    margin-top: 140px;
+    
+}
+
+.text-login{
+    padding: 300px;
+}
+
+.login-text {
+    font-size: 2.7rem;
+    font-family: "Dancing Script", cursive;
+}
+
+.login p{
+    padding-bottom: 20px;
+}
+
+button{
+    width: 106px;
+    height: 34px;
+    background-color: #DEB141;
+    border: 0;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.descriçao-tudo{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 26vh;
+    background-color: #DEB141;
+    gap: 10px;
+}
+
+.descriçao-tudo a{
+    text-decoration: none;
+}
+
+.descriçao{
+    width: 30%;
+    height: 100%;
+    margin: auto;
+}
+
+.ofertas{
+    background-color: white;
+    width: 33%;
+}
+
+.ofertas h2{
+    color: black;
+}
+
+.ano h2{
+    color:#4D380B;
+}
+
+.catalogo h2{
+    color:#4D380B;
+}
+
+.container-flip{
+    position: relative;
+    width: 80px;
+    height: 77px;
+}
+
+.container-flip:hover .flip{
+    transform: rotateY(180deg);
+}
+
+.flip{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transition: .5s;
+}
+
+.frente,.tras{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    backface-visibility: hidden;
+}
+
+.f1{
+    background-image: url(imagem/01bb87a1-9b32-4c6e-9caf-7b8dc7c244fe.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.f2{
+    background-image: url(imagem/01bb87a1-9b32-4c6e-9caf-7b8dc7c244fe.png);
+    background-size: cover;
+    background-position: center;
+    transform: rotateY(180deg);
+}
+
+.f3{
+    background-image: url(imagem/63d8598d-f499-4987-996e-1e73858fe19a.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.f4{
+    background-image: url(imagem/63d8598d-f499-4987-996e-1e73858fe19a.png);
+    background-size: cover;
+    background-position: center;
+    transform: rotateY(180deg);
+}
+
+.f5{
+    background-image: url(imagem/2706dd65-431f-4e65-a8df-d8482ba4901b.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.f6{
+    background-image: url(imagem/2706dd65-431f-4e65-a8df-d8482ba4901b.png);
+    background-size: cover;
+    background-position: center;
+    transform: rotateY(180deg);
+}
+
+.lembrete-tudo{
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: 100%;
+}
+
+.lembrete{
+    grid-row: 1/-1;
+    grid-column: 1/-2;
+}
+
+.lembrete-img{
+    grid-column: 2/-1;
+    grid-row: 1/-1;
+    background-image: url(imagem/Design\ sem\ nome\ \(16\).png);
+    width: 605px;
+    height: 530px;
+}
+
+.text{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 100%;
+}
+
+.text-lembrete{
+    width: 75%;
+}
+
+.lembrete-tudo i{
+    color: #9D0411;
+}
+
+footer{
+    background-color: #C0D1C9;
+    bottom: 0;
+    left: 0;
+    height: 270px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.tudo-footer{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    height: 90%;
+}
+
+.logo-footer{
+    width: 200px;
+    height: 200px;
+}
+
+.tudo-rede{
+    display: flex;
+    gap: 150px;
+}
+
+.tudo-rede h2{
+    margin-top: 40px;
+}
+
+.tudo-rede a{
+    text-decoration: none;
+    color: black;
+}
+
+footer ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+footer ul li a:hover{
+    cursor: pointer;
+    color: #4D380B;
+}
+
+footer ul a li:hover{
+    cursor: pointer;
+    color: #4D380B;
+}
+
+footer ul li{
+    margin-bottom: 5px;
+}
+
+.tudo-tudo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.redes-sociais{
+    display: flex;
+    
+}
+
+.icone{
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+.redes-sociais i{
+    font-size: 26px;
+    margin-top: 40px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+    padding-left: 10px;
+}
+
+.redes-sociais i:hover{
+    color: #4D380B;
+    transform: scale(1.1);
+}
+
+.botao{
+    width: 100%;
+    border-radius: 10px;
+}
+
+#footer{
+    width: 100%;
+    height: 30px;
+    background-color: #A2B0A9;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+}
+
+.banner2{
+    background-image: url(imagem/Leonardo_Phoenix_Create_a_serene_and_festive_Christmas_backgro_2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+}
+
+.lembrete-produtos {
+    font-size: 2rem;
+    font-family: "Dancing Script", cursive;
+    width: 580px;
+    height: 400px;
+    color: white;
+    text-shadow: 0.1em 0.1em 0.2em rgba(17, 15, 15, 0.76);
+    text-align: center;
+}
+
+.slider{
+    width: 900px;
+    height: 300px;
+    overflow: hidden;
+    background-color: #A2B0A9;
+    margin-right: 20px;
+}
+
+.slides{
+    width: 400%;
+    height: 300px;
+    display: flex;
+}
+
+.slides input{
+    display: none;
+}
+
+.slide{
+    width: 25%;
+    position: relative;
+}
+
+.slide img{
+    width: 900px;
+}
+
+.manual-navigation{
+    position: absolute;
+    width: 900px;
+    margin-top: -40px;
+    display: flex;
+    justify-content: center;
+}
+
+.manual-btn{
+    border: 2px solid white;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+    margin-top: 10px;
+}
+
+.manual-btn:not(:last-child){
+    margin-right: 40px;
+}
+
+.manual-btn:hover{
+    background-color: white;
+}
+
+#radio1:checked ~ .first{
+    margin-left: 0;
+}
+
+#radio2:checked ~.first{
+    margin-left: -25%;
+}
+
+#radio3:checked ~.first{
+    margin-left: -50%;
+}
+
+.navigation-auto div{
+    border: 2px solid rgba(255, 255, 255, 0.521);
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.navigation-auto{
+    position: absolute;
+    width: 900px;
+    margin-top: 270px;
+    display: flex;
+    justify-content: center;
+}
+
+.navigation-auto div:not(:last-child){
+    margin-right: 40px;
+}
+
+#radio1:checked ~ .navigation-auto .auto-btn1{
+    background-color: white;
+}
+
+#radio2:checked ~ .navigation-auto .auto-btn2{
+    background-color: white;
+}
+
+#radio3:checked ~ .navigation-auto .auto-btn3{
+    background-color: white;
+}
+
+.banner3{
+    padding: 20px 27px 20px 27px;
+    background-color: #DDD6D0;
+}
+
+.tudo-propaganda{
+    display: flex;
+    justify-content: space-between;
+}
+
+.tudo-propaganda{
+    display: grid;
+    grid-template-columns: 300px 300px 300px 338px;
+    grid-template-rows: 300px 300px 300px 300px 300px 300px;
+    gap: 20px;
+    padding-bottom: 300px;
+}
+
+.slider{
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+
+.tudo-produtos{
+    grid-column: 1/-2;
+    grid-row: 2/-1;
+}
+
+.lateral-tudo{
+    grid-column: 4/-1;
+    grid-row: 1/-1;
+    display: grid;
+    grid-template-columns: 338px;
+    grid-template-rows: 600px 600px 600px ;
+    gap: 20px;
+}
+
+.lateral1{
+    background-image: url(imagem/12356257-m.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-column: 1/-1 ;
+    grid-row: 1/2;
+}
+
+.lateral2{
+    background-image: url(imagem/10713449-m.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-column:1/-1 ;
+    grid-row: 2/3;
+}
+
+.lateral3{
+    background-image: url(imagem/12356242-m.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-column: 1/-1;
+    grid-row: 3/-1;
+}
+
+.text-produto span{
+    color: red;
+}
+
+.text-produto del{
+    color: gray;
+}
+
+.imagem1{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/JFLEGAL-Coroa-De-Natal-Redonda-Coroa-De-Flocagem-PE-Decora-o-De-Porta-Di-metro-Pin.webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem2{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/7127wMvmo3L._AC_SX679_.jpg);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem3{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/71eSH7hWtGL._AC_SX679_.jpg);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem4{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping.webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem5{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(1\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem6{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(2\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem7{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(3\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem8{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(4\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem9{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(5\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem10{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(6\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem11{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/Sf9a020b5666f484ebb851fae412036b6z_1024x1024@2x.webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem12{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/6-3.jpg);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem13{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(7\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem14{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/D_NQ_NP_669833-CBT80401659443_112024-O.webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem15{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(8\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.imagem16{
+    width: 160px;
+    height: 160px;
+    background-image: url(imagem/shopping\ \(9\).webp);
+    background-size: cover;
+    border: 7px solid white;
+}
+
+.produto{
+    display: flex;
+    gap: 40px;
+}
+
+.text-explicação{
+    font-size: 10px;
+}
+
+.text-produto{
+    width: 180px;
+}
+
+.banner4{
+    height: 100vh;
+    background-image: url(imagem/e.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-box{
+    display: flex;
+    align-items: center;
+}
+
+.container{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgb(255,255, 255, .2);
+    border-radius: 10px;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .2);
+}
+
+.container h1{
+        font-size: 3rem;
+        font-family: "Dancing Script", cursive;
+        text-align: center;
+}
+
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input{ 
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(16, 13, 13, 0.2);
+    outline: none;
+    font-size: 16px;
+    padding: 5px 20px;
+    border-radius: 40px;
+    color: black;
+}
+
+.input-box input::placeholder{
+    color: rgb(164, 159, 159);
+}
+
+.input-box i{
+    position: absolute;
+    right: 25px;
+    font-size: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.remember-forgot label input {
+    accent-color: black;
+    margin-right: 5px;
+}
+
+.remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+
+.remember-forgot a{
+    text-decoration: none;
+    color: black;
+}
+
+.remember-forgot a:hover{
+    text-decoration: underline;
+}
+
+.login-buton{
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+    font-weight: 400;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .2);
+}
+
+.registrar-login{
+
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+
+}
